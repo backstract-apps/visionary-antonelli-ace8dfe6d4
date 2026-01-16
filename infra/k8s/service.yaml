@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: visionary-antonelli-ace8dfe6d4-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: visionary-antonelli-ace8dfe6d4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
